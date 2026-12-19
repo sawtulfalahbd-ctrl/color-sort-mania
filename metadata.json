@@ -1,0 +1,6 @@
+{
+  "name": "Color Sort Mania",
+  "description": "4-mode color-sorting puzzle game with 8 distinct visual skins, offline solver, procedural audio, haptics, and ad-ready bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
